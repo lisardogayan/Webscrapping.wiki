@@ -1,6 +1,6 @@
 Welcome to the Webscraping wiki!
 
-Autores:
+Authors:
 * Lisardo Gayán Tremps
 * José Luis Melo Santos
 
