@@ -9,7 +9,7 @@ Also they are provided some files of scraping performed from 10th to 15th April.
 
 The principal files with their description are:
 
-* **Practica1.pdf** : Description of the proyect in Spanish..
+* **Práctica1.pdf** : Description of the proyect in Spanish..
 * **Test_Webscrapping.ipynb**: Initial test for web scrapping.
 * **Mediamarkt_Web_Scraping.ipynb**: Final version in Python notebook format.
 * **Mediamarkt_Web_Scraping.py**: Final version in Python format.
